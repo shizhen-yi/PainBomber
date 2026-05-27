@@ -1,18 +1,74 @@
 # PainBomber
 
-痛点攻击助手：一个伪装成聊天框的 iOS 自我监督工具。用户把待办事项和自己的“痛点”录入应用后，可以启动倒计时；超时后应用会通过通知、震动、Live Activity / 灵动岛和 AI 文案提醒用户回到正事上。
+> 痛点攻击助手：一个伪装成聊天框的 iOS 自我监督工具。先把待办和自己的“痛点”录进去，再启动倒计时；超时后用通知、震动、Live Activity / 灵动岛和 AI 文案把你拉回正事。
 
-> 这是一个个人实验项目，重点验证 SwiftUI、ActivityKit、Widget Extension、App Intents、本地存储和 DeepSeek API 的组合玩法。
+## 它能做什么
 
-## 功能
+- **聊天式待办**：像发消息一样记录“写周报”“复习论文”等待办。
+- **痛点管理**：维护会刺激自己行动的提醒素材。
+- **倒计时轰炸**：到点后触发通知、震动和轰炸状态。
+- **灵动岛 / 锁屏卡片**：用 Live Activity 展示提醒文案和未完成待办。
+- **AI 文案**：通过 DeepSeek Chat Completions 生成个性化提醒。
+- **本地存储**：待办、痛点、聊天记录和 API Key 保存在本机。
+- **App Intents**：支持通过系统快捷方式启动/停止。
 
-- 聊天式待办录入：像发消息一样记录待办。
-- 痛点管理：维护会刺激自己行动的提醒素材。
-- 倒计时触发：到点后触发通知、震动和轰炸状态。
-- Live Activity / 灵动岛：显示当前提醒文案和未完成待办。
-- AI 文案：通过 DeepSeek Chat Completions 生成个性化提醒。
-- 本地存储：待办、痛点、聊天记录和 API Key 保存在本机。
-- App Intents：支持通过系统快捷方式启动/停止。
+## 使用流程
+
+```mermaid
+flowchart TD
+    Start([打开 PainBomber]) --> Todo["聊天式录入待办"]
+    Start --> Pain["录入痛点素材"]
+    Todo --> Timer["启动倒计时"]
+    Pain --> Timer
+    Timer --> Leave["切到其他 App"]
+    Leave --> Fire{"时间到了"}
+    Fire --> Notify["通知 + 震动"]
+    Fire --> Live["灵动岛 / 锁屏 Live Activity"]
+    Fire --> AI["DeepSeek 生成提醒文案"]
+    Notify --> Back["回到 App"]
+    Live --> Back
+    AI --> Back
+    Back --> Stop["按“我去干活了”停止"]
+```
+
+## 快速开始
+
+### 1. 打开 Xcode 项目
+
+```bash
+open PainBomber.xcodeproj
+```
+
+### 2. 配置签名
+
+在 Xcode 中分别配置两个 target：
+
+1. 选择 `PainBomber` target。
+2. 进入 `Signing & Capabilities`。
+3. 选择自己的 Team。
+4. 将 Bundle Identifier 改成唯一值，例如 `com.yourname.painbomber`。
+5. 对 `PainBomberWidget` target 做同样设置，Bundle Identifier 保持为主 App 后面加 `.widget`。
+
+### 3. 运行到真机或 simulator
+
+选择设备后按 `Cmd + R`。
+
+如果你修改了 `project.yml`，用 XcodeGen 重新生成工程：
+
+```bash
+xcodegen generate
+```
+
+## DeepSeek API Key
+
+App 内设置页会要求填写 DeepSeek API Key。代码中没有内置 Key，开源仓库也不应该提交任何真实 Key。
+
+获取方式：
+
+1. 去 `https://platform.deepseek.com` 注册。
+2. 创建 API Key。
+3. 打开 PainBomber 设置页。
+4. 粘贴 Key 并保存。
 
 ## 技术栈
 
@@ -24,64 +80,18 @@
 - DeepSeek API
 - XcodeGen
 
-## 环境要求
-
-- Xcode 16 或更新版本
-- iOS 17 或更新版本
-- 如需体验灵动岛：iPhone 14 Pro 或更新的 Pro 机型
-- DeepSeek API Key，可在 `https://platform.deepseek.com` 获取
-
-## 运行
-
-如果你只想直接打开项目：
-
-```bash
-open PainBomber.xcodeproj
-```
-
-如果你修改了 `project.yml`，用 XcodeGen 重新生成工程：
-
-```bash
-xcodegen generate
-```
-
-然后在 Xcode 中完成签名配置：
-
-1. 选择 `PainBomber` target。
-2. 在 `Signing & Capabilities` 中选择自己的 Team。
-3. 将 Bundle Identifier 改成唯一值，例如 `com.yourname.painbomber`。
-4. 对 `PainBomberWidget` target 做同样设置，并保持后缀为 `.widget`。
-
-Widget 的 Bundle Identifier 应该是主 App Bundle Identifier 后面加 `.widget`。
-
-## DeepSeek API Key
-
-App 内设置页会要求填写 DeepSeek API Key。代码中没有内置 Key，开源仓库也不应该提交任何真实 Key。
-
-## 项目结构
+## 文件结构
 
 ```text
 PainBomber/
 ├── project.yml
 ├── PainBomber.xcodeproj
-├── README.md
-└── Sources/
-    ├── Shared/
-    │   ├── BombAttributes.swift
-    │   └── Models.swift
-    ├── PainBomber/
-    │   ├── PainBomberApp.swift
-    │   ├── ContentView.swift
-    │   ├── Storage.swift
-    │   ├── DeepSeekClient.swift
-    │   ├── BombTrigger.swift
-    │   ├── LiveActivityManager.swift
-    │   ├── SpeechManager.swift
-    │   ├── Intents.swift
-    │   └── Views/
-    └── PainBomberWidget/
-        ├── PainBomberWidget.swift
-        └── BombLiveActivity.swift
+├── Sources/
+│   ├── Shared/                  # 主 App 和 Widget 共享模型
+│   ├── PainBomber/              # 主 App
+│   └── PainBomberWidget/        # Live Activity / Widget Extension
+├── LICENSE
+└── README.md
 ```
 
 ## 已知限制
@@ -104,3 +114,7 @@ xcodebuild -project PainBomber.xcodeproj \
   CODE_SIGNING_ALLOWED=NO \
   build
 ```
+
+## License
+
+MIT License.
