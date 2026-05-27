@@ -1,0 +1,522 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AEDB153848850538DEAFB9C /* BombAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE05982813CEAD62614DAB2D /* BombAttributes.swift */; };
+		0D7977BF5992897A8F5AF8B8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E212EC5F48D3A6890EC225 /* ContentView.swift */; };
+		10B935AC8C0BFB4FE48FEFD4 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B049F09A5B988F806B5CE65 /* Models.swift */; };
+		1D2F81BB9A81CAF71178F3AD /* PainBomberWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 597B45B9E96AF41C7825862F /* PainBomberWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2C95914F977C798C6E50424F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17EE222408B08D327B9A3DF2 /* Assets.xcassets */; };
+		2E16369E63AE69F365CCB244 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B99DEF34BCE26D2192016778 /* Intents.swift */; };
+		30254D2E9494FAEFDFF6D70D /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B049F09A5B988F806B5CE65 /* Models.swift */; };
+		3540D82379764B8E9A1AA9AE /* PainBomberApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F30A738C771C91ECFAAE2B7 /* PainBomberApp.swift */; };
+		3C9AD4B557CBE655AF9F042D /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB028A22E330E26B63D772FC /* LiveActivityManager.swift */; };
+		53D341A3B96BEBB921495DFE /* BombOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4822F8CEE4709C1202B4628 /* BombOverlay.swift */; };
+		5BE1B9A575C165F17D912DBB /* PainBomberWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = E74335C0638CBB4E069D7AF3 /* PainBomberWidget.swift */; };
+		5CA01BC5DFA97021713B42E2 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47DE2FDC16AB985DD1F08C15 /* ChatView.swift */; };
+		6986958DE1BED292E930BD95 /* BombTrigger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B734C7B1FD52041344AA036 /* BombTrigger.swift */; };
+		6AB8A33CF39CD6B29C014406 /* SorePointsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE9575161E489118F218E317 /* SorePointsView.swift */; };
+		81A1A1B6968407A720D6CCD1 /* BombAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE05982813CEAD62614DAB2D /* BombAttributes.swift */; };
+		972CF25E4EAC50BCB824D78D /* NotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B7985F414E91CDD1361E597 /* NotificationDelegate.swift */; };
+		A03408EEAB0AA83779F1B1EB /* TimerControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 547AF76D2A3D81960624D714 /* TimerControlView.swift */; };
+		AC571B5A57C5AA659F9DE032 /* BombLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED4046087CF32F39A80DF19 /* BombLiveActivity.swift */; };
+		E74F1DD467C281B38FE3D0F1 /* DeepSeekClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40E8E6113AB10B3FE46F80FD /* DeepSeekClient.swift */; };
+		F74CB655718B9106EFB802AA /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975165055D3A6D023713EE9D /* Storage.swift */; };
+		FEB0C3ECDDBF68E98A69BB4D /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 463324B4C6D4259A0FE5B961 /* SpeechManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F2943463128C8556D91B7889 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A86D0F577C2B2FAD4D58CC75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23249BAC2D794EC4B79553AD;
+			remoteInfo = PainBomberWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7C14713863A495960442639E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1D2F81BB9A81CAF71178F3AD /* PainBomberWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		07E212EC5F48D3A6890EC225 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		17EE222408B08D327B9A3DF2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		40E8E6113AB10B3FE46F80FD /* DeepSeekClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSeekClient.swift; sourceTree = "<group>"; };
+		463324B4C6D4259A0FE5B961 /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechManager.swift; sourceTree = "<group>"; };
+		47DE2FDC16AB985DD1F08C15 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		547AF76D2A3D81960624D714 /* TimerControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerControlView.swift; sourceTree = "<group>"; };
+		597B45B9E96AF41C7825862F /* PainBomberWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PainBomberWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5AF7F0488D1E53F8AF0F2642 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5B049F09A5B988F806B5CE65 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		5ED4046087CF32F39A80DF19 /* BombLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BombLiveActivity.swift; sourceTree = "<group>"; };
+		6347FFAC05D7C0AB61FFB733 /* PainBomber.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PainBomber.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B734C7B1FD52041344AA036 /* BombTrigger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BombTrigger.swift; sourceTree = "<group>"; };
+		7F30A738C771C91ECFAAE2B7 /* PainBomberApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PainBomberApp.swift; sourceTree = "<group>"; };
+		975165055D3A6D023713EE9D /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		9B7985F414E91CDD1361E597 /* NotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDelegate.swift; sourceTree = "<group>"; };
+		AE05982813CEAD62614DAB2D /* BombAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BombAttributes.swift; sourceTree = "<group>"; };
+		B99DEF34BCE26D2192016778 /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
+		BB028A22E330E26B63D772FC /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		CAADD65054D10EC232CCDB94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CE9575161E489118F218E317 /* SorePointsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SorePointsView.swift; sourceTree = "<group>"; };
+		D4822F8CEE4709C1202B4628 /* BombOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BombOverlay.swift; sourceTree = "<group>"; };
+		E74335C0638CBB4E069D7AF3 /* PainBomberWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PainBomberWidget.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		531E5C463293F728C42AC307 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AE05982813CEAD62614DAB2D /* BombAttributes.swift */,
+				5B049F09A5B988F806B5CE65 /* Models.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		5C7A60DB93B3DB2FCC67DA44 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6347FFAC05D7C0AB61FFB733 /* PainBomber.app */,
+				597B45B9E96AF41C7825862F /* PainBomberWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5D6D18D292319B411C774A01 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				BC6D7B480CFD4F3A48DEE169 /* PainBomber */,
+				C3B5324F74CAA11C26D612DA /* PainBomberWidget */,
+				531E5C463293F728C42AC307 /* Shared */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		969A6C63FC3B219CD1FCECC9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D4822F8CEE4709C1202B4628 /* BombOverlay.swift */,
+				47DE2FDC16AB985DD1F08C15 /* ChatView.swift */,
+				CE9575161E489118F218E317 /* SorePointsView.swift */,
+				547AF76D2A3D81960624D714 /* TimerControlView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AFD1619D6CC351C0267B6DEB = {
+			isa = PBXGroup;
+			children = (
+				5D6D18D292319B411C774A01 /* Sources */,
+				5C7A60DB93B3DB2FCC67DA44 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BC6D7B480CFD4F3A48DEE169 /* PainBomber */ = {
+			isa = PBXGroup;
+			children = (
+				17EE222408B08D327B9A3DF2 /* Assets.xcassets */,
+				6B734C7B1FD52041344AA036 /* BombTrigger.swift */,
+				07E212EC5F48D3A6890EC225 /* ContentView.swift */,
+				40E8E6113AB10B3FE46F80FD /* DeepSeekClient.swift */,
+				CAADD65054D10EC232CCDB94 /* Info.plist */,
+				B99DEF34BCE26D2192016778 /* Intents.swift */,
+				BB028A22E330E26B63D772FC /* LiveActivityManager.swift */,
+				9B7985F414E91CDD1361E597 /* NotificationDelegate.swift */,
+				7F30A738C771C91ECFAAE2B7 /* PainBomberApp.swift */,
+				463324B4C6D4259A0FE5B961 /* SpeechManager.swift */,
+				975165055D3A6D023713EE9D /* Storage.swift */,
+				969A6C63FC3B219CD1FCECC9 /* Views */,
+			);
+			path = PainBomber;
+			sourceTree = "<group>";
+		};
+		C3B5324F74CAA11C26D612DA /* PainBomberWidget */ = {
+			isa = PBXGroup;
+			children = (
+				5ED4046087CF32F39A80DF19 /* BombLiveActivity.swift */,
+				5AF7F0488D1E53F8AF0F2642 /* Info.plist */,
+				E74335C0638CBB4E069D7AF3 /* PainBomberWidget.swift */,
+			);
+			path = PainBomberWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1CAE65785FDC03353B7491FF /* PainBomber */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 641B98C61B8A09D4961F384E /* Build configuration list for PBXNativeTarget "PainBomber" */;
+			buildPhases = (
+				A90CF8655AA45D8FEDE1A7C1 /* Sources */,
+				93404A2C8B1EF1186D0815AE /* Resources */,
+				7C14713863A495960442639E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CDADB065C098C792096DDD89 /* PBXTargetDependency */,
+			);
+			name = PainBomber;
+			packageProductDependencies = (
+			);
+			productName = PainBomber;
+			productReference = 6347FFAC05D7C0AB61FFB733 /* PainBomber.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23249BAC2D794EC4B79553AD /* PainBomberWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 74B34B61E5817D275B0390D1 /* Build configuration list for PBXNativeTarget "PainBomberWidget" */;
+			buildPhases = (
+				11EB32525DCA04DEF2AD8C69 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PainBomberWidget;
+			packageProductDependencies = (
+			);
+			productName = PainBomberWidget;
+			productReference = 597B45B9E96AF41C7825862F /* PainBomberWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A86D0F577C2B2FAD4D58CC75 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1CAE65785FDC03353B7491FF = {
+						ProvisioningStyle = Automatic;
+					};
+					23249BAC2D794EC4B79553AD = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 348E63D5D1094EC10307AAF2 /* Build configuration list for PBXProject "PainBomber" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AFD1619D6CC351C0267B6DEB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5C7A60DB93B3DB2FCC67DA44 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1CAE65785FDC03353B7491FF /* PainBomber */,
+				23249BAC2D794EC4B79553AD /* PainBomberWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		93404A2C8B1EF1186D0815AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C95914F977C798C6E50424F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11EB32525DCA04DEF2AD8C69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AEDB153848850538DEAFB9C /* BombAttributes.swift in Sources */,
+				AC571B5A57C5AA659F9DE032 /* BombLiveActivity.swift in Sources */,
+				10B935AC8C0BFB4FE48FEFD4 /* Models.swift in Sources */,
+				5BE1B9A575C165F17D912DBB /* PainBomberWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A90CF8655AA45D8FEDE1A7C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A1A1B6968407A720D6CCD1 /* BombAttributes.swift in Sources */,
+				53D341A3B96BEBB921495DFE /* BombOverlay.swift in Sources */,
+				6986958DE1BED292E930BD95 /* BombTrigger.swift in Sources */,
+				5CA01BC5DFA97021713B42E2 /* ChatView.swift in Sources */,
+				0D7977BF5992897A8F5AF8B8 /* ContentView.swift in Sources */,
+				E74F1DD467C281B38FE3D0F1 /* DeepSeekClient.swift in Sources */,
+				2E16369E63AE69F365CCB244 /* Intents.swift in Sources */,
+				3C9AD4B557CBE655AF9F042D /* LiveActivityManager.swift in Sources */,
+				30254D2E9494FAEFDFF6D70D /* Models.swift in Sources */,
+				972CF25E4EAC50BCB824D78D /* NotificationDelegate.swift in Sources */,
+				3540D82379764B8E9A1AA9AE /* PainBomberApp.swift in Sources */,
+				6AB8A33CF39CD6B29C014406 /* SorePointsView.swift in Sources */,
+				FEB0C3ECDDBF68E98A69BB4D /* SpeechManager.swift in Sources */,
+				F74CB655718B9106EFB802AA /* Storage.swift in Sources */,
+				A03408EEAB0AA83779F1B1EB /* TimerControlView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CDADB065C098C792096DDD89 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23249BAC2D794EC4B79553AD /* PainBomberWidget */;
+			targetProxy = F2943463128C8556D91B7889 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		378C4369EBC2C2A94A7F946A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		67F61F54D739174C9052BD51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Sources/PainBomber/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.painbomber.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		88C5AC4D1004D45031740097 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		89D7AF09054B44C2498C6E41 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Sources/PainBomberWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.painbomber.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CDFEE89135D524D8BB363E4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Sources/PainBomber/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.painbomber.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DC95918284E776E62E57118F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Sources/PainBomberWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.painbomber.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		348E63D5D1094EC10307AAF2 /* Build configuration list for PBXProject "PainBomber" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				378C4369EBC2C2A94A7F946A /* Debug */,
+				88C5AC4D1004D45031740097 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		641B98C61B8A09D4961F384E /* Build configuration list for PBXNativeTarget "PainBomber" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDFEE89135D524D8BB363E4C /* Debug */,
+				67F61F54D739174C9052BD51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		74B34B61E5817D275B0390D1 /* Build configuration list for PBXNativeTarget "PainBomberWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89D7AF09054B44C2498C6E41 /* Debug */,
+				DC95918284E776E62E57118F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A86D0F577C2B2FAD4D58CC75 /* Project object */;
+}

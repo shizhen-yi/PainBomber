@@ -1,0 +1,22 @@
+.DS_Store
+
+# Xcode user/local state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.moved-aside
+*.xcscmblueprint
+*.xccheckout
+
+# Signing/private material
+codesign*
+*.cer
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Local environment
+.env
+.env.*
+!.env.example
