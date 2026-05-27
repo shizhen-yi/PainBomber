@@ -1,5 +1,9 @@
 # PainBomber
 
+<p align="center">
+  <img src="Sources/PainBomber/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" alt="PainBomber 图标" width="128">
+</p>
+
 > 痛点攻击助手：一个伪装成聊天框的 iOS 自我监督工具。先把待办和自己的“痛点”录进去，再启动倒计时；超时后用通知、震动、Live Activity / 灵动岛和 AI 文案把你拉回正事。
 
 ## 它能做什么
